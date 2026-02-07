@@ -1,0 +1,29 @@
+# EBM Model Export Configuration
+# ================================
+# Default settings for the export workflow.
+
+# JSON export settings
+json:
+  # Detail level: minimal | interpretable | mergeable | all
+  detail: "all"
+  # Indentation for readability (set to null for compact output)
+  indent: 2
+
+# Excel export settings
+excel:
+  # Whether to include the interactive Evaluation worksheet
+  enable_evaluation: true
+  # Whether to display probability in the Evaluation sheet (classification only)
+  display_probability: true
+  # Whether to display distribution overlays on shape plots
+  display_distribution: true
+  # Maximum number of bins to display for interaction heatmaps
+  interaction_max_bins: 10
+
+# Output settings
+output:
+  # Default output directory
+  directory: "exports"
+  # Default file names
+  json_filename: "model_export.json"
+  excel_filename: "model_export.xlsx"
